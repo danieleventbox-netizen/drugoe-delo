@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" sizes="32x32" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%20width%3D%2232%22%20height%3D%2232%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20fill%3D%22%239cf03c%22/%3E%3Cpath%20fill%3D%22%2317191b%22%20d%3D%22M4%207L9%207L9%208L10%208L10%209L11%209L11%2010L12%2010L12%2015L11%2015L11%2016L10%2016L10%2017L9%2017L9%2018L4%2018L4%2017L3%2017L3%2016L2%2016L2%2015L1%2015L1%2010L2%2010L2%209L3%209L3%208L4%208ZM5%2011L4%2011L4%2014L5%2014L5%2015L8%2015L8%2014L9%2014L9%2011L8%2011L8%2010L5%2010ZM10%2011L28%2011L28%2019L31%2019L31%2025L28%2025L28%2022L17%2022L17%2025L14%2025L14%2019L17%2019L17%2014L10%2014ZM20%2019L25%2019L25%2014L20%2014Z%22/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" sizes="16x16" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%20width%3D%2216%22%20height%3D%2216%22%3E%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%239cf03c%22%2F%3E%3Cpath%20fill%3D%22%2317191b%22%20d%3D%22M0%203L13%203L13%2010L15%2010L15%2014L13%2014L13%2012L5%2012L5%2014L3%2014L3%2010L5%2010L5%205L0%205ZM7%2010L11%2010L11%205L7%205Z%22%2F%3E%3C%2Fsvg%3E">
+<title>Другое дело — единый ключ к решению любой задачи вашего бизнеса</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ================= ТОКЕНЫ ================= */
+:root{
+  --bg:#17191b;--ink:#f1f1ec;--soft:#c3c7cc;--muted:#878c93;--line:#2a2d31;--card:#1e2124;--paper:#f1f1ec;
+  --acc:#9cf03c;--on-acc:#17191b;
+  --fd:'Unbounded',sans-serif;--ft:'Onest',system-ui,sans-serif;--fdw:700;--case:none;--trk:-.02em;--lh-d:.98;
+  --kd:1;--kh:1;--kl:1;--k3:1;
+  --r:16px;--r-s:8px;--hdr:clamp(64px,calc(min(1vw,1.78vh)*4.4),92px);--tick:clamp(46px,calc(min(1vw,1.78vh)*3.2),64px);
+}
+
+/* Все размеры считаются от экрана: --u = 1 % ширины, но не больше 1,78 % высоты
+   --z — запас на сжатие слайда, если контент не влезает (ставит скрипт fit) */
+:root,section{
+  --u:calc(min(1vw,1.78vh)*var(--z,1));
+  --fs-display:clamp(calc(50px*var(--z,1)),calc(var(--u)*8.4*var(--kd)),184px);
+  --fs-h2:clamp(calc(28px*var(--z,1)),calc(var(--u)*3.5*var(--kh)),80px);
+  --fs-l:clamp(calc(24px*var(--z,1)),calc(var(--u)*2.4*var(--kl)),54px);
+  --fs-h3:clamp(calc(16px*var(--z,1)),calc(var(--u)*1.3*var(--k3)),30px);
+  --fs-lead:clamp(calc(15px*var(--z,1)),calc(var(--u)*1.28),24px);
+  --fs-body:clamp(calc(14px*var(--z,1)),calc(var(--u)*1.08),18px);
+  --fs-small:clamp(calc(13px*var(--z,1)),calc(var(--u)*.96),16px);
+  --fs-label:clamp(calc(10.5px*var(--z,1)),calc(var(--u)*.8),13px);
+  --s1:clamp(calc(6px*var(--z,1)),calc(var(--u)*.56),12px);
+  --s2:clamp(calc(10px*var(--z,1)),calc(var(--u)*1.1),22px);
+  --s3:clamp(calc(14px*var(--z,1)),calc(var(--u)*1.6),32px);
+  --s4:clamp(calc(18px*var(--z,1)),calc(var(--u)*2.2),44px);
+  --s5:clamp(calc(24px*var(--z,1)),calc(var(--u)*3.1),64px);
+  --ava:clamp(calc(40px*var(--z,1)),calc(var(--u)*3.9),80px);
+  --padl:20px;--padr:20px;
+}
+
+/* ================= БАЗА ================= */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 var(--fs-body)/1.5 var(--ft);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+b,strong{font-weight:600}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+/* ================= 7 РОЛЕЙ ТЕКСТА ================= */
+.h1,.h2,.h3,.l,.d{font-family:var(--fd);font-weight:var(--fdw);text-transform:var(--case);letter-spacing:var(--trk)}
+.h1{font-size:var(--fs-display);line-height:var(--lh-d)}
+.h2{font-size:var(--fs-h2);line-height:1.04;text-wrap:balance}
+.h3{font-size:var(--fs-h3);line-height:1.2;text-wrap:balance;hyphens:manual}
+.l{font-size:var(--fs-l);line-height:1.05;font-variant-numeric:tabular-nums;white-space:nowrap}
+.l small{font-size:var(--fs-h3);letter-spacing:0}
+.lead{font-size:var(--fs-lead);line-height:1.45;font-weight:500;color:var(--soft);text-wrap:pretty}
+.body{font-size:var(--fs-body);line-height:1.5;text-wrap:pretty}
+.small{font-size:var(--fs-small);line-height:1.45;text-wrap:pretty}
+.label{font-size:var(--fs-label);line-height:1.35;font-weight:600;text-transform:uppercase;letter-spacing:.12em}
+.muted{color:var(--muted)}.soft{color:var(--soft)}
+em{font-style:normal;color:var(--acc)}
+/* метка «заполним позже» */
+.q{display:inline-block;background:#ffd84d;color:#17191b;border-radius:4px;padding:0 6px;font:600 var(--fs-label)/1.7 var(--ft);letter-spacing:0;text-transform:none;vertical-align:middle;white-space:nowrap}
+
+/* ================= КНОПКИ ================= */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--s1);background:var(--acc);color:var(--on-acc);font:600 var(--fs-body)/1 var(--ft);padding:calc(var(--s2)*1.05) calc(var(--s3)*1.1);border-radius:999px;text-decoration:none;cursor:pointer;border:0;transition:transform .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn.sm{font-size:clamp(14px,calc(var(--u)*1),17px);padding:.8em 1.3em}
+.btn.dark{background:var(--on-acc);color:var(--acc)}
+
+/* ================= ШАПКА ================= */
+.top{position:fixed;inset:0 0 auto 0;z-index:30;height:var(--hdr);display:flex;align-items:center;gap:16px;padding:0 20px;background:#17191bf7}
+/* логотип — файл dd-c-horizontal.svg без правок · 30 px высоты на экране 1920 · охранное поле x = 14u свободно */
+.logo{display:block;flex:none;line-height:0;text-decoration:none}
+.logo svg{display:block;height:clamp(22px,calc(var(--u)*1.5625),40px);width:auto}
+.top .tag{display:none;color:var(--muted);font-size:var(--fs-small);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.top .btn.sm{display:none}
+.burger{display:inline-flex;align-items:center;gap:10px;background:#1e2124e6;border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;font-size:14px;color:var(--ink)}
+.burger i{width:16px;height:10px;border-top:2px solid currentColor;border-bottom:2px solid currentColor}
+body.menu .burger i{height:2px;border-bottom:0}
+
+/* ================= МЕНЮ (рельс) ================= */
+/* знак 32 px — минимум брендбука · плашка 46 px: поле 7 px ≥ x = 14u = 6,05 px */
+.rail{display:none;flex-direction:column;gap:2px}
+.rail .mk{background:var(--acc);color:var(--on-acc);border-radius:var(--r-s);width:46px;height:46px;flex:none;display:grid;place-items:center;margin:0 0 8px;font-size:14px;text-decoration:none}
+.rail a.it{display:flex;align-items:center;gap:24px;color:var(--muted);text-decoration:none;padding:9px 15px;border-radius:var(--r-s);white-space:nowrap;font-size:14px;line-height:1.3}
+.rail a.it .n{min-width:16px;font-size:11px;font-weight:600;letter-spacing:.06em;text-align:center}
+.rail a.it:hover{color:var(--ink)}
+.rail a.it.on{background:var(--acc);color:var(--on-acc)}
+.rail .subs{display:flex;flex-direction:column}
+.rail .subs a{font-size:13px;line-height:1.3;padding:5px 8px 5px 60px;color:var(--soft);white-space:nowrap;text-decoration:none}
+.rail .subs a:hover{color:var(--acc)}
+.rail .subs a:before{content:"";width:6px;height:6px;border-radius:1px;background:var(--acc);margin-right:10px;display:inline-block;vertical-align:middle}
+.rail .sep{height:1px;background:var(--line);margin:8px 4px;flex:none}
+.rail .arr{display:none;gap:4px;margin-top:6px}
+.rail .arr button{width:46px;height:34px;border-radius:var(--r-s);border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer;font-size:16px;line-height:1}
+.rail .arr button:hover{border-color:var(--acc);color:var(--acc)}
+.rail .arr button:disabled{opacity:.3;cursor:default;border-color:var(--line);color:var(--soft)}
+/* мобильное меню на весь экран */
+body.menu{overflow:hidden}
+body.menu .rail{display:flex;position:fixed;inset:var(--hdr) 0 0 0;z-index:29;background:var(--bg);padding:12px 20px 32px;overflow:auto}
+body.menu .rail .mk{display:none}
+body.menu .rail a.it{font-size:18px;padding:12px}
+body.menu .rail .subs a{font-size:15px;padding:7px 12px 7px 64px}
+
+/* ================= СЛАЙДЫ: общий каркас ================= */
+section{position:relative;padding:calc(var(--hdr) + 24px) var(--padr) 56px var(--padl);border-bottom:1px solid var(--line);overflow:hidden}
+.head{display:grid;gap:var(--s2);margin-bottom:var(--s4)}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--acc)}
+.eyebrow:before{content:"";width:24px;height:2px;background:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+.group{color:var(--muted);margin:var(--s3) 0 var(--s2)}
+.group:first-child{margin-top:0}
+
+/* 01 · Герой */
+#s1{padding-bottom:calc(var(--tick) + 32px)}
+.hero{display:grid;gap:var(--s4)}
+.hero .h1{color:var(--acc)}
+.hero .h1 .o{display:block;color:var(--ink)}
+.claim{margin-top:var(--s3);max-width:24em}
+.claim b{font-weight:inherit;color:var(--acc)}
+.proof{margin-top:var(--s2)}
+.act{margin-top:var(--s4);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s3)}
+.pile{display:flex;align-items:center;gap:12px;text-decoration:none}
+.pile .faces{display:flex}
+.pile img{filter:grayscale(1);width:calc(var(--ava)*.82);height:calc(var(--ava)*.82);border-radius:50%;object-fit:cover;object-position:center 12%;border:2px solid var(--bg);margin-left:calc(var(--ava)*-.24);filter:grayscale(1)}
+.pile img:first-child{margin-left:0}
+.pile:hover img{filter:none}
+.pile .small b{display:block;color:var(--ink);font-weight:600}
+.portrait{position:relative;border-radius:var(--r);overflow:hidden;background:var(--card);aspect-ratio:4/5;width:min(100%,420px)}
+.portrait img,.person img{object-fit:cover;object-position:center 16%;filter:grayscale(1) contrast(1.06);transition:filter .35s}
+.portrait img{width:100%;height:100%}
+.portrait:hover img,.person:hover img{filter:none}
+.portrait .cap{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:var(--s2) var(--s3);background:var(--bg)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s3);margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--line)}
+.stats .small{margin-top:var(--s1)}
+.ticker{position:absolute;left:0;right:0;bottom:0;height:var(--tick);display:flex;align-items:center;background:var(--acc);color:var(--on-acc);white-space:nowrap;overflow:hidden;font-size:clamp(15px,calc(var(--u)*1.2),22px)}
+.ticker span{display:inline-block;padding-left:24px;animation:run 60s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+
+/* 02 · Путь */
+.ladder{display:grid;gap:var(--s2)}
+.step{padding:var(--s3);display:flex;flex-direction:column;gap:var(--s1);overflow:hidden}
+.step .l{margin-top:auto;padding-top:var(--s2);color:var(--ink)}
+.step .br{border-top:1px solid var(--line);padding-top:var(--s1);margin-top:var(--s1)}
+/* один акцент на экран: текущий этап — салатовая рамка и ключевая цифра, салатового на слайде до 8 % */
+.step.now{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.step.now .l{color:var(--acc)}
+
+/* 03 · Что построил: продающий слайд */
+.sell{display:grid;gap:var(--s5)}
+.sell-l .h2{margin-top:var(--s2)}
+.sell-l .lead{margin-top:var(--s3);max-width:30em}
+.kpi{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:var(--s2) var(--s5);margin-top:var(--s4);padding-top:var(--s3);border-top:1px solid var(--line)}
+.kpi .l{color:var(--acc)}
+.kpi .small{margin-top:var(--s1);max-width:12em}
+.sell-r{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2);overflow:hidden}
+.biglist{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s4)}
+.biglist li{display:flex;align-items:baseline;gap:var(--s2);padding:calc(var(--s1)*1.2) 0;border-bottom:1px solid var(--line)}
+.biglist li .label{color:var(--acc);min-width:2em}
+.svc2{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:var(--s2) var(--s4)}
+.svc2 li{display:flex;flex-direction:column;gap:4px}
+.svc2 .h3{color:var(--acc)}
+.sell-r .label.muted + .svc2,.sell-r .label.muted + .biglist{margin-top:calc(var(--s1)*-1)}
+.sell-r .sep2{height:var(--s1)}
+
+/* 04 · Бренды */
+.projects{display:grid;gap:var(--s2);grid-template-columns:repeat(2,1fr)}
+.wall{font-size:var(--fs-l);line-height:1.3;margin-bottom:var(--s4)}
+.wall i{font-style:normal;color:var(--muted)}
+.projects > div{padding:var(--s3);display:flex;flex-direction:column;justify-content:space-between;gap:var(--s1);min-height:100px;overflow:hidden}
+.projects .hl{background:var(--acc);color:var(--on-acc);border-color:transparent}
+.projects .hl .soft{color:var(--on-acc)}
+
+/* 05 · Направления: фото небольшое, внутри ячейки; число направлений любое */
+.team{display:grid;gap:var(--s2);grid-template-columns:1fr}
+.pc{display:grid;grid-template-columns:32% minmax(0,1fr);position:relative;overflow:hidden;min-height:176px;transition:border-color .2s;scroll-margin-top:calc(var(--hdr) + 16px)}
+.pc:hover{border-color:var(--acc)}
+.pc .ph{width:100%;height:100%;object-fit:cover;object-position:center 14%;filter:grayscale(1) contrast(1.06);transition:filter .35s;background:var(--line)}
+.pc:hover .ph{filter:none}
+.pc .tx{display:flex;flex-direction:column;gap:calc(var(--s1)*.75);padding:calc(var(--s2)*.85) var(--s3) calc(var(--s2)*.85) var(--s2);min-width:0}
+.pc .num{position:absolute;top:var(--s1);left:var(--s1);background:#17191bd9;color:var(--ink);border-radius:var(--r-s);padding:3px 7px;line-height:1.2}
+.pc .desc{color:var(--soft);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc .who{margin-top:auto;padding-top:var(--s1);border-top:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.pc .who b{font-weight:600;font-size:var(--fs-small);line-height:1.3}
+.pc .who .small{display:block}
+.pc.me{border-color:color-mix(in srgb,var(--acc) 60%,transparent)}
+.pc.me .num{background:var(--acc);color:var(--on-acc)}
+.pc.ask{display:flex;flex-direction:column;justify-content:space-between;gap:var(--s1);padding:var(--s2) var(--s3);background:var(--acc);color:var(--on-acc);border-color:transparent}
+.pc.ask .small{color:var(--on-acc)}
+.pc.ask .btn{align-self:flex-start}
+.pc.flash{animation:flash 1.8s ease-out}
+@keyframes flash{0%,35%{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}100%{box-shadow:0 0 0 0 #0000}}
+.team-nav{display:none;gap:6px}
+.team-nav button{width:40px;height:34px;border-radius:var(--r-s);border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer;font-size:16px}
+.team-nav button:hover{border-color:var(--acc);color:var(--acc)}
+#s5.scrolls .team-nav{display:flex}
+
+/* 06 · Заявка */
+.cta{display:grid;gap:var(--s5)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s2);margin-top:var(--s4)}
+.how > div{border-top:2px solid var(--acc);padding-top:var(--s2)}
+.how .h3{margin:var(--s1) 0 4px}
+.person{display:flex;gap:var(--s3);align-items:center;margin-top:var(--s4)}
+.person img{width:calc(var(--ava)*1.3);height:calc(var(--ava)*1.55);border-radius:var(--r-s)}
+.person .small{margin-top:4px}
+.form{background:var(--paper);color:var(--on-acc);border-radius:var(--r);padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2)}
+.form .label{color:var(--on-acc)}
+.form input,.form select,.form textarea{width:100%;font:400 var(--fs-body)/1.4 var(--ft);color:var(--on-acc);background:var(--paper);border:1px solid #17191b8c;border-radius:var(--r-s);padding:calc(var(--s2)*1.1) var(--s2);outline:none;resize:none}
+.form select{appearance:none;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2317191b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 16px center;padding-right:40px;color:var(--on-acc)}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--on-acc)}
+.form ::placeholder{color:#17191ba6;opacity:1}
+.form :focus-visible{outline-color:var(--on-acc)}
+.form .legal{color:#17191ba6;font-size:var(--fs-label);line-height:1.4}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px var(--s3);margin-top:var(--s5);padding-top:var(--s3);border-top:1px solid var(--line)}
+
+/* ================= ПЛАНШЕТ ================= */
+@media (min-width:640px){
+  :root,section{--padl:32px;--padr:32px}
+  .top{padding:0 32px}
+  .top .btn.sm{display:inline-flex}
+  .team,.ladder{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);align-items:end}
+}
+
+/* ================= КОМПЬЮТЕР: ширина от 1024 ================= */
+@media (min-width:1024px){
+  .projects,.team,.ladder{grid-template-columns:repeat(4,1fr)}
+  .sell{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+  .head{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);align-items:end;column-gap:var(--s5)}
+  .head .eyebrow{grid-column:1/-1}
+  .head .lead{justify-self:end;max-width:30em;padding-bottom:.35em}
+  #s5 .head{grid-template-columns:auto minmax(0,1fr)}
+  .cta{grid-template-columns:minmax(0,1fr) minmax(340px,.78fr);align-items:center}
+}
+@media (min-width:1280px){.top .tag{display:block}}
+
+/* ================= РЕЖИМ ПРЕЗЕНТАЦИИ: экран от 1024×600 =================
+   каждый раздел ровно на экран, листаются по одному, меню слева */
+@media (min-width:1024px) and (min-height:600px){
+  html{scroll-snap-type:y mandatory}
+  :root,section{--padl:max(104px,calc((100vw - 1760px)/2));--padr:max(var(--s5),calc((100vw - 1760px)/2))}
+  .top{padding:0 var(--padr) 0 var(--padl)}
+  .burger{display:none}
+  .rail{display:flex;position:fixed;left:16px;top:50%;transform:translateY(-50%);z-index:31;background:#1e2124eb;border:1px solid var(--line);border-radius:var(--r);padding:8px;width:64px;overflow:hidden;transition:width .25s;backdrop-filter:blur(8px)}
+  .rail:hover,.rail:focus-within{width:300px}
+  .rail .subs{max-height:0;overflow:hidden;transition:max-height .3s}
+  .rail:hover .subs,.rail:focus-within .subs{max-height:420px}
+  .rail .arr{display:flex;flex-direction:column}
+
+  section{height:100vh;height:100svh;display:flex;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;padding:calc(var(--hdr) + var(--s2)) var(--padr) var(--s5) var(--padl)}
+  .head{margin-bottom:var(--s3);flex:none}
+
+  /* 01: портрет на всю высоту свободного места */
+  #s1{padding-bottom:calc(var(--tick) + var(--s3))}
+  .hero{flex:1;min-height:0;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:minmax(0,1fr);align-items:center;container-type:size}
+  .portrait{height:100cqh;width:auto;max-width:44cqw;justify-self:end}
+  .stats{flex:none}
+
+  /* 02: лестница растёт к текущему этапу */
+  .ladder{flex:1;min-height:0;grid-template-rows:minmax(0,1fr);align-items:end}
+  .step:nth-child(1){height:76%}.step:nth-child(2){height:84%}.step:nth-child(3){height:92%}.step:nth-child(4){height:100%}
+
+  /* 03 */
+  .sell{flex:1;min-height:0}
+  .sell-r{max-height:100%}
+
+  /* 04 */
+  .wall{flex:none}
+  .projects{flex:1;min-height:0;grid-auto-rows:minmax(0,1fr)}
+  .projects > div{min-height:0}
+
+  /* 05: сетка 4×3 (на экранах 4:3 и 16:10 — 3×4); если направлений больше, листается вбок */
+  .team{flex:1;min-height:0;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(3,minmax(0,1fr));overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+  .team.many{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*var(--s2))/4);overflow-x:auto}
+  .team::-webkit-scrollbar{display:none}
+  .team > *{scroll-snap-align:start;min-height:0}
+  .team-nav{position:absolute;right:var(--padr);bottom:calc(var(--s5)/2 - 17px)}
+
+  /* 06 */
+  .cta{flex:1;min-height:0}
+  .foot{flex:none;margin-top:var(--s3)}
+}
+@media (min-width:1024px) and (min-height:600px) and (max-aspect-ratio:3/2){
+  .team{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr))}
+  .team.many{grid-template-columns:none;grid-auto-columns:calc((100% - 2*var(--s2))/3)}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#s1" aria-label="Другое дело — в начало"><svg aria-hidden="true" focusable="false" viewBox="0 0 281.224 40"><path fill="#9cf03c" d="M0 13A13 13 0 1 1 26 13A13 13 0 1 1 0 13ZM6 13A7 7 0 1 0 20 13A7 7 0 1 0 6 13ZM22 10.25L68 10.25L68 27.75L74 27.75L74 40L68 40L68 33.25L44 33.25L44 40L38 40L38 27.75L44 27.75L44 15.75L22 15.75ZM50 27.75L62 27.75L62 15.75L50 15.75Z"/><path fill="#f1f1ec" d="M92.66 34.37L88 34.37L88 26.36L91.89 26.36L93.47 26.41L105.95 26.41L107.20 26.36L112.43 26.36L112.43 34.37L107.78 34.37L107.78 30.75L92.66 30.75L92.66 34.37ZM91.74 12.75L91.74 12.75L109.34 12.75L109.34 29.36L104.34 29.36L104.34 14.84L106.60 17.09L94.38 17.09L96.45 15.44Q96.64 16.54 96.68 17.57Q96.71 18.61 96.71 19.54L96.71 19.54Q96.71 22.35 96.22 24.27Q95.73 26.19 94.76 27.17Q93.78 28.16 92.32 28.16L92.32 28.16L90.23 26.43Q91.19 25.30 91.65 23.35Q92.10 21.39 92.10 18.51L92.10 18.51Q92.10 17.19 92.01 15.75Q91.91 14.31 91.74 12.75ZM114.11 34.71L114.11 17.05L119.03 17.05L119.03 20.98L118.82 21.56L118.82 25.40L119.03 26.53L119.03 34.71L114.11 34.71ZM117.47 23.91L117.47 23.91Q117.78 21.68 118.78 20.06Q119.78 18.44 121.31 17.54Q122.85 16.64 124.79 16.64L124.79 16.64Q126.81 16.64 128.33 17.55Q129.86 18.46 130.71 20.09Q131.56 21.73 131.56 23.91L131.56 23.91Q131.56 26.05 130.71 27.69Q129.86 29.33 128.33 30.23Q126.81 31.13 124.79 31.13L124.79 31.13Q122.85 31.13 121.31 30.23Q119.78 29.33 118.79 27.70Q117.81 26.07 117.47 23.91ZM126.62 23.91L126.62 23.91Q126.62 22.88 126.20 22.09Q125.78 21.29 125.02 20.84Q124.26 20.38 123.30 20.38L123.30 20.38Q122.32 20.38 121.43 20.84Q120.54 21.29 119.87 22.09Q119.20 22.88 118.84 23.91L118.84 23.91Q119.20 24.92 119.87 25.71Q120.54 26.50 121.43 26.95Q122.32 27.39 123.30 27.39L123.30 27.39Q124.26 27.39 125.02 26.95Q125.78 26.50 126.20 25.71Q126.62 24.92 126.62 23.91ZM137.82 35.09L137.82 35.09Q136.31 35.09 135.14 34.72Q133.96 34.35 132.86 33.58L132.86 33.58L132.86 30.17Q133.98 30.89 134.97 31.21Q135.95 31.52 137.13 31.52L137.13 31.52Q138.11 31.52 138.88 31.09Q139.65 30.65 140.13 29.50L140.13 29.50L145.38 17.05L150.59 17.05L144.02 31.01Q143.32 32.53 142.32 33.43Q141.33 34.33 140.18 34.71Q139.02 35.09 137.82 35.09ZM142.72 29.48L137.99 29.48L132.16 17.05L137.56 17.05L142.72 29.48ZM151.60 17.05L163.55 17.05L163.55 20.74L154.26 20.74L156.52 18.49L156.52 30.75L151.60 30.75L151.60 17.05ZM173.01 31.13L173.01 31.13Q170.37 31.13 168.40 30.23Q166.43 29.33 165.33 27.69Q164.22 26.05 164.22 23.91L164.22 23.91Q164.22 21.73 165.33 20.09Q166.43 18.46 168.40 17.55Q170.37 16.64 173.01 16.64L173.01 16.64Q175.62 16.64 177.60 17.55Q179.58 18.46 180.69 20.09Q181.79 21.73 181.79 23.91L181.79 23.91Q181.79 26.05 180.69 27.69Q179.58 29.33 177.60 30.23Q175.62 31.13 173.01 31.13ZM173.01 27.51L173.01 27.51Q174.21 27.51 175.06 27.08Q175.91 26.65 176.37 25.83Q176.82 25.01 176.82 23.91L176.82 23.91Q176.82 22.76 176.37 21.95Q175.91 21.15 175.06 20.72Q174.21 20.29 173.01 20.29L173.01 20.29Q171.81 20.29 170.94 20.72Q170.08 21.15 169.62 21.95Q169.17 22.76 169.17 23.89L169.17 23.89Q169.17 25.01 169.62 25.83Q170.08 26.65 170.94 27.08Q171.81 27.51 173.01 27.51ZM191.54 31.13L191.54 31.13Q189.04 31.13 187.08 30.22Q185.13 29.31 184 27.67Q182.87 26.02 182.87 23.84L182.87 23.84Q182.87 21.70 183.95 20.08Q185.03 18.46 186.92 17.55Q188.80 16.64 191.18 16.64L191.18 16.64Q193.65 16.64 195.39 17.71Q197.13 18.77 198.08 20.72Q199.02 22.66 199.02 25.30L199.02 25.30L186.83 25.30L186.83 22.35L196.26 22.35L194.66 23.38Q194.56 22.33 194.13 21.59Q193.70 20.86 192.99 20.48Q192.28 20.09 191.30 20.09L191.30 20.09Q190.22 20.09 189.45 20.53Q188.68 20.96 188.25 21.71Q187.82 22.47 187.82 23.48L187.82 23.48Q187.82 24.77 188.40 25.67Q188.99 26.57 190.13 27.05Q191.27 27.53 192.93 27.53L192.93 27.53Q194.44 27.53 195.94 27.14Q197.44 26.74 198.66 26.02L198.66 26.02L198.66 29.14Q197.25 30.10 195.44 30.62Q193.62 31.13 191.54 31.13ZM221.25 27.10L225.86 27.10L225.86 34.04L221.63 34.04L221.63 30.75L209.66 30.75L209.66 34.04L205.43 34.04L205.43 27.10L209.56 27.10L210.47 27.17L220.41 27.17L221.25 27.10ZM208.29 17.05L208.29 17.05L223.36 17.05L223.36 29.81L218.49 29.81L218.49 18.37L220.72 20.60L210.69 20.60L212.51 18.82Q212.85 19.81 212.92 20.68Q212.99 21.56 212.99 22.28L212.99 22.28Q212.99 25.59 211.86 27.43Q210.74 29.26 208.70 29.26L208.70 29.26L206.70 27.58Q208.58 26.29 208.58 21.29L208.58 21.29Q208.58 20.33 208.50 19.25Q208.43 18.17 208.29 17.05ZM235.50 31.13L235.50 31.13Q233.01 31.13 231.05 30.22Q229.10 29.31 227.97 27.67Q226.84 26.02 226.84 23.84L226.84 23.84Q226.84 21.70 227.92 20.08Q229.00 18.46 230.88 17.55Q232.77 16.64 235.14 16.64L235.14 16.64Q237.62 16.64 239.36 17.71Q241.10 18.77 242.04 20.72Q242.99 22.66 242.99 25.30L242.99 25.30L230.80 25.30L230.80 22.35L240.23 22.35L238.62 23.38Q238.53 22.33 238.10 21.59Q237.66 20.86 236.96 20.48Q236.25 20.09 235.26 20.09L235.26 20.09Q234.18 20.09 233.42 20.53Q232.65 20.96 232.22 21.71Q231.78 22.47 231.78 23.48L231.78 23.48Q231.78 24.77 232.37 25.67Q232.96 26.57 234.10 27.05Q235.24 27.53 236.90 27.53L236.90 27.53Q238.41 27.53 239.91 27.14Q241.41 26.74 242.63 26.02L242.63 26.02L242.63 29.14Q241.22 30.10 239.40 30.62Q237.59 31.13 235.50 31.13ZM247.07 17.05L247.07 17.05L261.95 17.05L261.95 30.75L257.03 30.75L257.03 18.44L259.29 20.69L249.52 20.69L251.58 18.80Q251.73 20.21 251.80 21.37Q251.87 22.52 251.87 23.43L251.87 23.43Q251.87 27.46 250.64 29.25Q249.40 31.04 246.64 31.04L246.64 31.04Q245.82 31.04 245.10 30.87Q244.38 30.70 243.69 30.32L243.69 30.32L243.69 26.84Q244.12 27.01 244.54 27.09Q244.96 27.17 245.30 27.17L245.30 27.17Q246.47 27.17 246.95 26.14Q247.43 25.11 247.43 22.76L247.43 22.76Q247.43 21.63 247.35 20.20Q247.26 18.77 247.07 17.05ZM272.44 31.13L272.44 31.13Q269.80 31.13 267.83 30.23Q265.86 29.33 264.76 27.69Q263.66 26.05 263.66 23.91L263.66 23.91Q263.66 21.73 264.76 20.09Q265.86 18.46 267.83 17.55Q269.80 16.64 272.44 16.64L272.44 16.64Q275.06 16.64 277.04 17.55Q279.02 18.46 280.12 20.09Q281.22 21.73 281.22 23.91L281.22 23.91Q281.22 26.05 280.12 27.69Q279.02 29.33 277.04 30.23Q275.06 31.13 272.44 31.13ZM272.44 27.51L272.44 27.51Q273.64 27.51 274.49 27.08Q275.34 26.65 275.80 25.83Q276.26 25.01 276.26 23.91L276.26 23.91Q276.26 22.76 275.80 21.95Q275.34 21.15 274.49 20.72Q273.64 20.29 272.44 20.29L272.44 20.29Q271.24 20.29 270.38 20.72Q269.51 21.15 269.06 21.95Q268.60 22.76 268.60 23.89L268.60 23.89Q268.60 25.01 269.06 25.83Q269.51 26.65 270.38 27.08Q271.24 27.51 272.44 27.51Z"/></svg></a>
+  <span class="tag">единый ключ к&nbsp;решению любой задачи вашего бизнеса</span>
+  <div class="right">
+    <a class="btn sm" href="#s6">Оставить заявку</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="rail"><i></i>Меню</button>
+  </div>
+</header>
+
+<nav class="rail" id="rail" aria-label="Разделы">
+  <a class="mk" href="#s1" aria-label="В начало"><svg viewBox="0 0 74 40" width="32" aria-hidden="true"><path fill="currentColor" d="M0 13A13 13 0 1 1 26 13A13 13 0 1 1 0 13ZM6 13A7 7 0 1 0 20 13A7 7 0 1 0 6 13ZM22 10.25L68 10.25L68 27.75L74 27.75L74 40L68 40L68 33.25L44 33.25L44 40L38 40L38 27.75L44 27.75L44 15.75L22 15.75ZM50 27.75L62 27.75L62 15.75L50 15.75Z"/></svg></a>
+  <a class="it on" href="#s1"><span class="n">01</span>Другое дело</a>
+  <a class="it" href="#s2"><span class="n">02</span>Путь</a>
+  <a class="it" href="#s3"><span class="n">03</span>Что я&nbsp;построил</a>
+  <a class="it" href="#s4"><span class="n">04</span>Бренды</a>
+  <a class="it" href="#s5"><span class="n">05</span>Направления</a>
+  <div class="subs">
+    <a href="#d01">Управление и&nbsp;развитие</a><a href="#d02">Продажи</a><a href="#d03">Маркетинг · ИИ · блогеры</a><a href="#d06">Юристы</a><a href="#d07">Тендеры и&nbsp;госзакупки</a><a href="#d08">IT</a><a href="#d09">Мероприятия · аренда</a><a href="#d11">Корпоративная культура</a>
+  </div>
+  <div class="sep"></div>
+  <a class="it" href="#s6"><span class="n">→</span>Оставить заявку</a>
+  <div class="arr"><button type="button" data-go="-1" aria-label="Предыдущий раздел">↑</button><button type="button" data-go="1" aria-label="Следующий раздел">↓</button></div>
+</nav>
+
+<main>
+<!-- 01 · Герой -->
+<section id="s1">
+  <div class="hero">
+    <div>
+      <h1 class="h1">Другое<span class="o">дело</span></h1>
+      <p class="h3 claim">Единый ключ к&nbsp;решению <b>любой задачи</b> вашего бизнеса</p>
+      <p class="label muted proof">Продажи · Право · Тендеры · Маркетинг · IT · Мероприятия</p>
+      <div class="act">
+        <a class="btn" href="#s6">Разобрать задачу <span aria-hidden="true">→</span></a>
+        <a class="pile" href="#s5"><span class="faces"><img src="files/dd-p-sales.jpg" alt=""><img src="files/dd-p-law.jpg" alt=""><img src="files/dd-p-mkt.jpg" alt=""><img src="files/dd-p-tender.jpg" alt=""><img src="files/dd-p-it.jpg" alt=""></span><span class="small muted"><b>Команда экспертов</b>под&nbsp;любую задачу</span></a>
+      </div>
+    </div>
+    <figure class="portrait"><img src="files/dd-p-daniel.jpg" alt="Даниель Попов">
+      <figcaption class="cap"><div class="h3">Даниель Попов</div><div class="small soft">основатель «Другого дела»</div></figcaption></figure>
+  </div>
+  <div class="stats">
+    <div><div class="l">17&nbsp;лет</div><div class="small muted">в&nbsp;управлении проектами и&nbsp;компаниями</div></div>
+    <div><div class="l">300+</div><div class="small muted">человек в&nbsp;команде</div></div>
+    <div><div class="l"><small>до</small> 200 <small>млн&nbsp;₽</small></div><div class="small muted">оборот группы компаний в&nbsp;месяц</div></div>
+    <div><div class="l">20+</div><div class="small muted">федеральных и&nbsp;мировых брендов</div></div>
+  </div>
+  <div class="ticker h3" aria-hidden="true"><span>Mercedes ◆ Kaspersky ◆ ВТБ ◆ МегаФон ◆ Microsoft ◆ BMW ◆ Sony ◆ Toyota ◆ SAP ◆ Herbalife ◆ Матч ТВ ◆ Pernod Ricard ◆ Beluga ◆ Skillbox ◆ Reebok ◆ Avilon ◆ Mercedes ◆ Kaspersky ◆ ВТБ ◆ МегаФон ◆ Microsoft ◆ BMW ◆ Sony ◆ Toyota ◆ SAP ◆ Herbalife ◆ Матч ТВ ◆ Pernod Ricard ◆ Beluga ◆ Skillbox ◆ Reebok ◆ Avilon ◆</span></div>
+</section>
+
+<!-- 02 · Путь -->
+<section id="s2">
+  <div class="head">
+    <div class="eyebrow label">02 / Путь</div>
+    <h2 class="h2">Четыре компании <em>за&nbsp;17&nbsp;лет</em></h2>
+    <p class="lead">От&nbsp;реализации проектов до&nbsp;управления группой компаний</p>
+  </div>
+  <div class="ladder">
+    <div class="step card fitc"><div class="label muted">2009–2014 · ARS Communications</div><div class="h3">Реализация проектов</div>
+      <div class="l">5&nbsp;лет</div><div class="body soft">проекты для&nbsp;мировых брендов</div>
+      <div class="small muted br">Toyota · Lexus · Microsoft · SAP · Sony · BMW</div></div>
+    <div class="step card fitc"><div class="label muted">2014–2021 · Avangard Rus</div><div class="h3">Руководитель реализации проектов</div>
+      <div class="l">30+</div><div class="body soft">крупных проектов в&nbsp;год</div>
+      <div class="small muted br">Mercedes · Kaspersky · ВТБ · МегаФон · Herbalife · Pernod Ricard</div></div>
+    <div class="step card fitc"><div class="label muted"><span class="q">годы?</span> · ГК PRO-Интерактив</div><div class="h3">Коммерческий и&nbsp;операционный директор</div>
+      <div class="l"><small>до</small> 200 <small>млн&nbsp;₽</small></div><div class="body soft">оборот группы в&nbsp;месяц</div>
+      <div class="small muted br">шатры · кейтеринг · мебель · декор · мастер-классы · технический продакшн · типография</div></div>
+    <div class="step card now fitc"><div class="label muted">2026 · АРТ-Актив</div><div class="h3">Генеральный директор</div>
+      <div class="l">№&nbsp;1</div><div class="body soft">бренд группы по&nbsp;обороту</div>
+      <div class="small muted br">с&nbsp;ноября 2026 новый этап</div></div>
+  </div>
+</section>
+
+<!-- 03 · Что построил: продающий слайд -->
+<section id="s3">
+  <div class="sell">
+    <div class="sell-l">
+      <div class="eyebrow label">03 / Что я&nbsp;построил</div>
+      <h2 class="h2">От&nbsp;идеи <em>до&nbsp;оборота</em></h2>
+      <p class="lead">Развивал продуктовые направления и&nbsp;с&nbsp;нуля строил службы в&nbsp;группе компаний PRO-Интерактив</p>
+      <div class="kpi">
+        <div><div class="l"><small>до</small> 200 <small>млн&nbsp;₽</small></div><div class="small muted">оборот группы компаний в&nbsp;месяц</div></div>
+        <div><div class="l">300+</div><div class="small muted">человек в&nbsp;команде</div></div>
+        <div><div class="l">7</div><div class="small muted">продуктовых направлений</div></div>
+      </div>
+      <div class="act"><a class="btn" href="#s6">Построить у&nbsp;вас <span aria-hidden="true">→</span></a><span class="small muted">запущу направление или&nbsp;службу под&nbsp;вашу задачу</span></div>
+    </div>
+    <div class="sell-r card fitc">
+      <div class="label muted">Продуктовые направления</div>
+      <ol class="biglist h3">
+        <li><span class="label">01</span>Шатры</li><li><span class="label">05</span>Мастер-классы</li>
+        <li><span class="label">02</span>Кейтеринг</li><li><span class="label">06</span>Технический продакшн</li>
+        <li><span class="label">03</span>Мебель</li><li><span class="label">07</span>Типография</li>
+        <li><span class="label">04</span>Декор</li>
+      </ol>
+      <div class="sep2"></div>
+      <div class="label muted">Службы с&nbsp;нуля</div>
+      <ul class="svc2">
+        <li><b class="h3">Отдел продаж</b><span class="small soft">найм, обучение, CRM</span></li>
+        <li><b class="h3">Юридическая служба</b><span class="small soft">договоры, споры, проверка контрагентов</span></li>
+        <li><b class="h3">Тендерный отдел</b><span class="small soft">44-ФЗ · 223-ФЗ · коммерческие тендеры</span></li>
+        <li><b class="h3">Корпоративная культура</b><span class="small soft">кэмпы и&nbsp;обучение в&nbsp;холдинге</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 04 · Бренды -->
+<section id="s4">
+  <div class="head">
+    <div class="eyebrow label">04 / Бренды</div>
+    <h2 class="h2">20+ федеральных <em>и&nbsp;мировых брендов</em></h2>
+    <p class="lead">Проекты, которые я&nbsp;вёл и&nbsp;за&nbsp;которые отвечал</p>
+  </div>
+  <p class="wall d">Mercedes <i>/</i> BMW <i>/</i> Toyota <i>/</i> Lexus <i>/</i> Microsoft <i>/</i> SAP <i>/</i> Sony <i>/</i> Kaspersky <i>/</i> ВТБ <i>/</i> МегаФон <i>/</i> Матч&nbsp;ТВ <i>/</i> Herbalife <i>/</i> Pernod&nbsp;Ricard <i>/</i> Beluga <i>/</i> Reebok <i>/</i> Skillbox <i>/</i> Avilon <i>/</i> USM <i>/</i> Epicenter</p>
+  <div class="projects">
+    <div class="card fitc"><div class="h3">Kaspersky</div><div class="small soft">активности, шатры, мебель</div></div>
+    <div class="card fitc"><div class="h3">Матч ТВ</div><div class="small soft">полоса препятствий «Вызов&nbsp;3.0»</div></div>
+    <div class="card fitc"><div class="h3">STO ЛИЦА</div><div class="small soft">3&nbsp;000&nbsp;м² шатров на&nbsp;полгода</div></div>
+    <div class="card fitc"><div class="h3">МегаФон</div><div class="small soft">проект «Успеть за&nbsp;30»</div></div>
+    <div class="card fitc"><div class="h3">Herbalife</div><div class="small soft">всероссийский слёт в&nbsp;Сочи</div></div>
+    <div class="card fitc"><div class="h3">Epicenter</div><div class="small soft">чемпионаты по&nbsp;DOTA&nbsp;2 и&nbsp;CS:GO</div></div>
+    <div class="card fitc"><div class="h3">Beluga и&nbsp;Pernod Ricard</div><div class="small soft">туры по&nbsp;России</div></div>
+    <div class="card hl fitc"><div class="l">30+</div><div class="small soft">крупных проектов в&nbsp;год</div></div>
+  </div>
+</section>
+
+<!-- 05 · Направления -->
+<section id="s5">
+  <div class="head">
+    <div class="eyebrow label">05 / Направления</div>
+    <h2 class="h2">Одна заявка, <em>вся команда</em></h2>
+    <p class="lead">Заявку принимаю лично и&nbsp;сам собираю команду под&nbsp;задачу</p>
+  </div>
+  <div class="team">
+    <article class="pc card me fitc" id="d01"><img class="ph" src="files/dd-p-daniel.jpg" alt="Даниель Попов" loading="lazy"><div class="tx"><span class="label num">01</span><h3 class="h3">Управление бизнесом</h3><p class="small desc">Аудит, стратегия, антикризис, рост</p><div class="who"><b>Даниель Попов</b><span class="small muted">основатель «Другого дела»</span></div></div></article>
+    <article class="pc card fitc" id="d02"><img class="ph" src="files/dd-p-sales.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">02</span><h3 class="h3">Продажи</h3><p class="small desc">Отдел продаж с&nbsp;нуля, найм, скрипты, CRM</p><div class="who"><b>Дмитрий Панькин</b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card fitc" id="d03"><img class="ph" src="files/dd-p-mkt.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">03</span><h3 class="h3">Маркетинг</h3><p class="small desc">Стратегия, сайт, SEO, контекст, Яндекс Карты</p><div class="who"><b>Кирилл Мирный</b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card fitc" id="d04"><img class="ph" src="files/dd-p-ai.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">04</span><h3 class="h3">ИИ и&nbsp;авто&shy;матизация</h3><p class="small desc">ИИ-агенты, автоматизация процессов, продвижение</p><div class="who"><b>Слава <span class="q">фамилия</span></b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card fitc" id="d05"><img class="ph" src="files/dd-p-blog.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">05</span><h3 class="h3">Блогеры</h3><p class="small desc">Подбор блогеров и&nbsp;интеграции под&nbsp;продажи</p><div class="who"><b>Дмитрий Базылев</b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card fitc" id="d06"><img class="ph" src="files/dd-p-law.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">06</span><h3 class="h3">Юристы</h3><p class="small desc">Договоры, арбитраж, банкротство, налоги</p><div class="who"><b>Евгений Зорин</b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card fitc" id="d07"><img class="ph" src="files/dd-p-tender.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">07</span><h3 class="h3">Тендеры и&nbsp;госзакупки</h3><p class="small desc">44-ФЗ, 223-ФЗ, коммерческие тендеры</p><div class="who"><b><span class="q">ФИО</span></b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card fitc" id="d08"><img class="ph" src="files/dd-p-it.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">08</span><h3 class="h3">IT</h3><p class="small desc">CRM, 1С, Битрикс24, разработка</p><div class="who"><b>Антон Каледин</b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card fitc" id="d09"><img class="ph" src="files/dd-p-event.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">09</span><h3 class="h3">Мероприятия</h3><p class="small desc">Корпоративы, конференции, свадьбы</p><div class="who"><b>Маргарита Лейтус и&nbsp;Надежда Фомина</b><span class="q">должности · Добро ивент</span></div></div></article>
+    <article class="pc card fitc" id="d10"><img class="ph" src="files/dd-p-rent.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">10</span><h3 class="h3">Аренда оборудования</h3><p class="small desc">8&nbsp;000&nbsp;м² шатров · 7&nbsp;500 единиц мебели</p><div class="who"><b><span class="q">ФИО</span></b><span class="q">должность · PRO-Интерактив</span></div></div></article>
+    <article class="pc card fitc" id="d11"><img class="ph" src="files/dd-p-culture.jpg" alt="" loading="lazy"><div class="tx"><span class="label num">11</span><h3 class="h3">Корпоративная культура</h3><p class="small desc">Кэмпы, мотивация, вовлечённость, обучение</p><div class="who"><b><span class="q">ФИО</span></b><span class="q">должность, компания</span></div></div></article>
+    <article class="pc card ask fitc"><span class="label">Другое</span><h3 class="h3">Нет нужного направления?</h3><p class="small">Опишите задачу, подберу специалиста</p>
+      <a class="btn sm dark" href="#s6">Описать задачу <span aria-hidden="true">→</span></a></article>
+  </div>
+  <div class="team-nav"><button type="button" data-t="-1" aria-label="Назад">←</button><button type="button" data-t="1" aria-label="Ещё направления">→</button></div>
+</section>
+
+<!-- 06 · Заявка -->
+<section id="s6">
+  <div class="cta">
+    <div>
+      <div class="eyebrow label">06 / Заявка</div>
+      <h2 class="h2" style="margin-top:var(--s2)">Опишите <em>задачу</em></h2>
+      <div class="how">
+        <div><span class="label muted">01</span><div class="h3">Заявка</div><div class="small soft">пара фраз о&nbsp;задаче и&nbsp;сроке</div></div>
+        <div><span class="label muted">02</span><div class="h3">Встреча</div><div class="small soft">разбираем задачу лично</div></div>
+        <div><span class="label muted">03</span><div class="h3">План</div><div class="small soft">команда, сроки и&nbsp;смета</div></div>
+      </div>
+      <div class="person"><img src="files/dd-p-daniel.jpg" alt="Даниель Попов"><div><div class="h3">Даниель Попов</div><div class="small muted">отвечаю на&nbsp;заявки лично</div></div></div>
+    </div>
+    <form class="form" onsubmit="return false">
+      <div class="label">Заявка</div>
+      <input placeholder="Имя" aria-label="Имя" autocomplete="name">
+      <input placeholder="Телефон или&nbsp;Telegram" aria-label="Телефон или Telegram" autocomplete="tel">
+      <select aria-label="Направление">
+        <option value="">Направление, если знаете</option>
+        <option>Управление и&nbsp;развитие бизнеса</option><option>Продажи</option><option>Маркетинг</option><option>ИИ и&nbsp;автоматизация</option><option>Блогеры</option><option>Юристы</option><option>Тендеры и&nbsp;госзакупки</option><option>IT</option><option>Мероприятия</option><option>Аренда оборудования</option><option>Корпоративная культура</option><option>Другое</option>
+      </select>
+      <textarea rows="3" placeholder="Задача и&nbsp;срок" aria-label="Задача и срок"></textarea>
+      <button class="btn" type="submit">Отправить <span aria-hidden="true">→</span></button>
+      <p class="legal">Нажимая «Отправить», вы&nbsp;соглашаетесь на&nbsp;обработку персональных данных</p>
+    </form>
+  </div>
+  <div class="foot small muted"><span>«Другое дело» · Даниель Попов · Москва</span><span>единый ключ к&nbsp;решению любой задачи вашего бизнеса</span></div>
+</section>
+</main>
+
+<script>
+(function(){
+var root=document.documentElement, body=document.body;
+var secs=[].slice.call(document.querySelectorAll('section'));
+var slideMQ=matchMedia('(min-width:1024px) and (min-height:600px)');
+
+try{localStorage.removeItem('dd-acc2');localStorage.removeItem('dd-font')}catch(e){}
+
+/* Мобильное меню */
+var burger=document.querySelector('.burger');
+function menu(open){body.classList.toggle('menu',open);burger.setAttribute('aria-expanded',open)}
+burger.addEventListener('click',function(){menu(!body.classList.contains('menu'))});
+document.querySelectorAll('.rail a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+
+/* Пункты-направления: в режиме презентации листаем к слайду 05 и подсвечиваем ячейку */
+document.querySelectorAll('.rail .subs a').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var card=document.querySelector(a.getAttribute('href'));if(!card)return;
+    if(slideMQ.matches){e.preventDefault();document.getElementById('s5').scrollIntoView({behavior:'smooth'})}
+    card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash');
+  });
+});
+
+/* Активный раздел и стрелки */
+var links=[].slice.call(document.querySelectorAll('.rail a.it'));
+var cur=0, up=document.querySelector('[data-go="-1"]'), dn=document.querySelector('[data-go="1"]');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){cur=secs.indexOf(e.target);
+  links.forEach(function(l){l.classList.toggle('on',l.getAttribute('href')==='#'+e.target.id)});
+  up.disabled=cur===0;dn.disabled=cur===secs.length-1;}})},{rootMargin:'-45% 0px -45% 0px'});
+secs.forEach(function(s){io.observe(s)});
+document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){
+  var i=Math.max(0,Math.min(secs.length-1,cur+(+b.dataset.go)));secs[i].scrollIntoView({behavior:'smooth'})})});
+
+/* Лента направлений: стрелки появляются, только если ячеек больше, чем влезает */
+var team=document.querySelector('.team'), s5=document.getElementById('s5');
+team.classList.toggle('many',team.children.length>12);
+function teamNav(){s5.classList.toggle('scrolls',slideMQ.matches&&team.scrollWidth>team.clientWidth+2)}
+document.querySelectorAll('[data-t]').forEach(function(b){b.addEventListener('click',function(){team.scrollBy({left:(+b.dataset.t)*team.clientWidth,behavior:'smooth'})})});
+
+/* Подгонка: если на маленьком экране слайд не влезает, ужимаем его целиком */
+function over(s){
+  if(s.scrollHeight>s.clientHeight+1)return true;
+  var els=s.querySelectorAll('.fitc,.hero,.cta');
+  for(var i=0;i<els.length;i++){if(els[i].scrollHeight>els[i].clientHeight+1)return true}
+  return false;
+}
+function fit(){
+  secs.forEach(function(s){
+    s.style.removeProperty('--z');
+    if(!slideMQ.matches)return;
+    var z=1;
+    while(z>0.7&&over(s)){z=Math.round((z-0.04)*100)/100;s.style.setProperty('--z',z)}
+  });
+}
+var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){fit();teamNav()},120)});
+(document.fonts?document.fonts.ready:Promise.resolve()).then(fit);
+window.addEventListener('load',function(){fit();teamNav()});
+})();
+</script>
+</body>
+</html>
